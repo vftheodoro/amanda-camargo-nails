@@ -8,7 +8,7 @@ import { Icon } from "@/components/icon";
 import { JsonLd } from "@/components/json-ld";
 import { PriceList } from "@/modules/services/price-list";
 import { ContactSection } from "@/modules/contact/contact-section";
-import { breadcrumbSchema, pageMetadata } from "@/lib/seo";
+import { breadcrumbSchema, pageMetadata, serviceSchema } from "@/lib/seo";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -23,7 +23,7 @@ export async function generateMetadata({
   const service = servicePages.find((item) => item.slug === slug);
   if (!service) return {};
   return pageMetadata(
-    `${service.name} em Barnabés, Juquitiba`,
+    `${service.name} em breve em Sorocaba`,
     service.description,
     `/servicos/${service.slug}`,
   );
@@ -54,7 +54,7 @@ export default async function ServiceDetail({
               <h1>
                 {service.name}
                 <br />
-                <em>em Juquitiba.</em>
+                <em>em breve em Sorocaba.</em>
               </h1>
               <p className="service-detail-headline">{service.headline}</p>
               <p>{service.detail}</p>
@@ -93,9 +93,9 @@ export default async function ServiceDetail({
               <em>seu investimento.</em>
             </h2>
             <p>
-              Atendimento em Barnabés, Juquitiba,
+              Em breve em Sorocaba.
               <br />
-              somente com horário marcado.
+              Consulte Amanda sobre a disponibilidade.
             </p>
           </div>
           <PriceList category={service.slug} />
@@ -103,6 +103,7 @@ export default async function ServiceDetail({
       </section>
       <Faq items={service.faqs} />
       <ContactSection />
+      <JsonLd data={serviceSchema(service)} />
       <JsonLd
         data={breadcrumbSchema([
           { name: "Início", path: "/" },

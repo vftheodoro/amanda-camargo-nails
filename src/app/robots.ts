@@ -8,7 +8,7 @@ export default function robots(): MetadataRoute.Robots {
       ...(isPreview ? { disallow: "/" } : { allow: "/" }),
     },
     ...(!isPreview
-      ? { sitemap: `${business.domain}/sitemap.xml`, host: business.domain }
+      ? { sitemap: `${business.domain}/sitemap.xml` }
       : {}),
   };
 }

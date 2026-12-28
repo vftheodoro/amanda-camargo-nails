@@ -776,6 +776,11 @@
   .service-detail-grid h1 {
     font-size: 46px;
   }
+  .service-detail-grid h1 em {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 0.68em;
+  }
   .service-detail-headline {
     font-size: 22px;
   }

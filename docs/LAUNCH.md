@@ -23,9 +23,9 @@ A Vercel já associa os dois domínios ao projeto, com redirecionamento 308 de w
 
 ## Busca local
 
-- Verificar ou criar o Perfil da Empresa com Amanda como responsável.
-- Manter nome, telefone, endereço e disponibilidade coerentes com este site.
-- Selecionar a categoria adequada de salão de manicure e os serviços reais.
+- Antes de criar ou alterar o Perfil da Empresa, seguir `SEO-SOROCABA.md`.
+- Manter nome, telefone e disponibilidade coerentes com este site.
+- Só depois de definidos local e data: selecionar a categoria adequada (salão de manicure) e os serviços reais.
 - Adicionar trabalhos autênticos e solicitar avaliações honestas a clientes, sem oferecer avaliações fictícias.
 - Criar propriedade de domínio no Google Search Console, verificar por TXT e enviar `/sitemap.xml`.
 - Acompanhar indexação, consultas, páginas de entrada e Core Web Vitals com dados reais.
@@ -35,14 +35,13 @@ Sem acesso ao Search Console ou Perfil da Empresa, essas etapas permanecem como 
 ## Aceite e manutenção
 
 - Conferir preços e telefone antes de publicar alterações.
-- Testar agenda, WhatsApp e Maps a cada troca de contato ou endereço.
-- Atualizar o catálogo no site e na MinhaAgenda simultaneamente.
+- Testar WhatsApp e Instagram a cada troca de contato.
 - Testar com teclado, a 375/768/1024/1440 px e com redução de movimento.
 - Executar testes unitários, build e verificação HTTP antes de publicar.
 - Manter imagens leves e dimensões explícitas; não incorporar feed do Instagram.
 - Atualizar a data `lastModified` do sitemap quando houver alterações de conteúdo.
-- Validar `NailSalon` e breadcrumbs em validadores Schema.org/Google; elegibilidade não garante exibição especial.
+- Validar `Organization`, `Service` e breadcrumbs em validadores Schema.org/Google; elegibilidade não garante exibição especial.
 
 ## Riscos e escala
 
-O conteúdo é pré-renderizado e entregue por CDN. Os pontos externos são MinhaAgenda, WhatsApp e Google Maps; o site não controla a disponibilidade deles. Atualizações de fotos e preços exigem commit e novo deploy. O custo e limites de tráfego dependem do plano Vercel. Nenhum banco ou sessão de usuário é necessário.
+O conteúdo é pré-renderizado e entregue por CDN. Os pontos externos são WhatsApp e Instagram; o site não controla a disponibilidade deles. Atualizações de fotos e preços exigem commit e novo deploy. O custo e limites de tráfego dependem do plano Vercel. Nenhum banco ou sessão de usuário é necessário.

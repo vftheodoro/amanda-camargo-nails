@@ -69,7 +69,7 @@ export const services: readonly Service[] = [
     name: "Remoção",
     price: 35,
     description:
-      "Remoção do procedimento. Informe a técnica anterior ao agendar.",
+      "Remoção do procedimento. Informe a técnica anterior no primeiro contato.",
   },
   {
     id: "conserto",
@@ -87,7 +87,7 @@ export const servicePages: readonly ServicePage[] = [
     eyebrow: "Comprimento com personalidade",
     headline: "O formato dos seus sonhos. O cuidado que você merece.",
     description:
-      "Alongamento de unhas em gel com molde F1 em Barnabés, Juquitiba. Estrutura, comprimento e acabamento personalizados por Amanda Camargo.",
+      "Alongamento de unhas em gel com molde F1 por Amanda Camargo, em breve em Sorocaba. Formato e comprimento personalizados; consulte a disponibilidade.",
     detail:
       "A técnica com molde F1 permite construir o alongamento em gel e criar o comprimento desejado. O formato e a proposta são conversados no atendimento para combinar com suas preferências e sua rotina. Cada etapa pede tempo e atenção aos detalhes.",
     image: "/images/unhas-04.webp",
@@ -123,7 +123,7 @@ export const servicePages: readonly ServicePage[] = [
     eyebrow: "Suas unhas, valorizadas",
     headline: "A beleza das suas unhas naturais, com um cuidado a mais.",
     description:
-      "Banho de gel em unhas naturais em Barnabés, Juquitiba. Conheça a técnica, os valores e a manutenção com Amanda Camargo.",
+      "Banho de gel em unhas naturais, sem acrescentar comprimento, com Amanda Camargo, em breve em Sorocaba. Veja valores e cuidados de manutenção.",
     detail:
       "O banho de gel é feito sobre as unhas naturais, sem acrescentar comprimento. A camada de gel oferece resistência e recebe o acabamento escolhido para você. É uma opção para quem quer valorizar o próprio comprimento com o cuidado de uma nail designer.",
     image: "/images/unhas-02.webp",
@@ -154,7 +154,7 @@ export const servicePages: readonly ServicePage[] = [
     eyebrow: "Seu momento de cuidado",
     headline: "Das cores clássicas aos detalhes que são só seus.",
     description:
-      "Manicure tradicional e manicure pró com esmaltação em gel em Barnabés, Juquitiba. Veja preços e agende com Amanda Camargo.",
+      "Manicure tradicional ou com esmaltação em gel por Amanda Camargo, em breve em Sorocaba. Compare as opções e consulte a disponibilidade.",
     detail:
       "Escolha entre a manicure tradicional, com cutilagem e esmaltação, e a manicure pró, com esmaltação em gel nas unhas naturais. Um atendimento com tempo para escolher sua cor, cuidar das mãos e valorizar os detalhes.",
     image: "/images/unhas-01.webp",
@@ -164,7 +164,7 @@ export const servicePages: readonly ServicePage[] = [
       "Manicure tradicional ou em gel",
       "Cores para diferentes estilos",
       "Atendimento de 1h30 a 2h30",
-      "Escolha do serviço antes de agendar",
+      "Escolha do serviço antes de marcar",
     ],
     faqs: [
       {
@@ -185,16 +185,16 @@ export const servicePages: readonly ServicePage[] = [
     eyebrow: "Cuidado até a ponta dos pés",
     headline: "Um detalhe de beleza. Um momento para você.",
     description:
-      "Pedicure tradicional e pedicure pró com esmaltação em gel em Barnabés, Juquitiba. Consulte os valores e agende com Amanda Camargo.",
+      "Pedicure tradicional ou em gel com Amanda Camargo, em breve em Sorocaba. Veja os valores e tire dúvidas pelo WhatsApp antes de marcar.",
     detail:
-      "O atendimento de pedicure está disponível com esmaltação tradicional ou em gel. Escolha a opção que combina com você e consulte os horários disponíveis. Se já tem um procedimento nos pés, informe no agendamento para receber a orientação adequada.",
+      "A pedicure pode ser feita com esmaltação tradicional ou em gel. Escolha a opção que combina com você e consulte a disponibilidade. Se já tem um procedimento nos pés, informe no primeiro contato para receber a orientação adequada.",
     image: "/images/unhas-10.webp",
     imageAlt: "Pedicure com esmaltação branca realizado por Amanda Camargo",
     benefits: [
       "Esmaltação tradicional ou em gel",
-      "Atendimento individual com horário marcado",
+      "Atendimento individual",
       "Orientação sobre procedimentos anteriores",
-      "Agendamento online ou contato pelo WhatsApp",
+      "Consulta de disponibilidade pelo WhatsApp",
     ],
     faqs: [
       {
@@ -205,7 +205,7 @@ export const servicePages: readonly ServicePage[] = [
       {
         question: "Como saber o tempo necessário para a pedicure?",
         answer:
-          "Consulte Amanda pelo WhatsApp antes de agendar se tiver dúvidas sobre o serviço ou algum procedimento anterior.",
+          "Consulte Amanda pelo WhatsApp antes de marcar se tiver dúvidas sobre o serviço ou algum procedimento anterior.",
       },
     ],
   },

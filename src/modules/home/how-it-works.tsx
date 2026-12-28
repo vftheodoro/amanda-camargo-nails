@@ -24,15 +24,15 @@ export function HowItWorks() {
             },
             {
               number: "02",
-              title: "Reserve seu momento",
+              title: "Consulte a disponibilidade",
               description:
-                "Consulte a disponibilidade e agende com antecedência pela MinhaAgenda.",
+                "Fale com Amanda pelo WhatsApp sobre a chegada a Sorocaba.",
             },
             {
               number: "03",
               title: "Deixe os detalhes comigo",
               description:
-                "Venha no seu horário e aproveite um atendimento pensado para você.",
+                "Com o horário combinado, aproveite um atendimento pensado para você.",
             },
           ].map((step) => (
             <article key={step.number}>

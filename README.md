@@ -1,6 +1,6 @@
 # Amanda Camargo Nails
 
-Site institucional de Amanda Camargo, nail designer em Barnabés, Juquitiba–SP.
+Site institucional de Amanda Camargo, nail designer. Em breve em Sorocaba–SP: endereço e data de início ainda não confirmados (ver `docs/SEO-SOROCABA.md`).
 
 Domínio canônico: https://amandacamargonails.com.br
 
@@ -36,7 +36,7 @@ Next.js App Router, TypeScript estrito e Tailwind CSS. Páginas pré-renderizada
 
 ## Atualizar conteúdo
 
-Preços e técnicas: `src/content/services.ts`. Endereço, telefone, expediente, regras e perguntas: `src/content/business.ts`. Fotografias: `public/images`, com metadados em `src/content/gallery.ts`. Cada mudança deve atualizar também as informações correspondentes na MinhaAgenda e no Perfil da Empresa, quando houver.
+Preços e técnicas: `src/content/services.ts`. Localização, telefone, regras e perguntas: `src/content/business.ts`. Fotografias: `public/images`, com metadados em `src/content/gallery.ts`. Cada mudança deve atualizar também o Instagram e o Perfil da Empresa, quando houver. O agendamento é feito pelo WhatsApp.
 
 Não adicionar depoimentos, certificações ou estatísticas sem fonte e autorização. Não há avaliações publicadas nesta versão.
 

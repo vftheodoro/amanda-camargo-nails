@@ -1,5 +1,5 @@
 import { business } from "@/content/business";
-import { mapsUrl, whatsappUrl } from "@/lib/links";
+import { whatsappUrl } from "@/lib/links";
 import { Icon } from "@/components/icon";
 import { BookingLink } from "@/components/booking-link";
 
@@ -8,35 +8,28 @@ export function ContactSection() {
     <section className="section contact-section" id="localizacao">
       <div className="container contact-layout">
         <div>
-          <p className="eyebrow">Pertinho de você</p>
+          <p className="eyebrow">Novidade</p>
           <h2>
-            Seu novo endereço
+            Em breve
             <br />
-            de <em>autocuidado.</em>
+            em <em>Sorocaba.</em>
           </h2>
           <p className="contact-intro">
-            Em Barnabés, Juquitiba, um horário reservado para cuidar de você e
-            dos detalhes que fazem a diferença.
+            Amanda está se mudando para Sorocaba–SP com o seu negócio. O endereço
+            e a data de início ainda serão definidos.
           </p>
           <div className="contact-details">
             <div>
               <Icon name="pin" />
               <p>
-                <strong>Venha me conhecer</strong>
-                {business.address.street}
-                <br />
-                Barnabés · Juquitiba – SP
-                <br />
-                CEP {business.address.postalCode}
+                <strong>Endereço em Sorocaba</strong>
+                Ainda a confirmar.
               </p>
             </div>
             <div>
               <Icon name="clock" />
               <p>
-                <strong>No seu tempo, com hora marcada</strong>Atendimento das
-                08h às 17h.
-                <br />
-                Consulte os dias e horários na agenda.
+                <strong>Dias e horários</strong>A definir. Consulte a Amanda.
               </p>
             </div>
             <div>
@@ -55,11 +48,11 @@ export function ContactSection() {
           </div>
           <a
             className="text-link"
-            href={mapsUrl()}
+            href={business.instagramUrl}
             target="_blank"
             rel="noopener noreferrer"
           >
-            Traçar minha rota <Icon name="arrow" />
+            Acompanhar as novidades no Instagram <Icon name="arrow" />
           </a>
         </div>
         <div className="appointment-card">
@@ -74,7 +67,8 @@ export function ContactSection() {
           </h3>
           <p>
             Escolha o seu cuidado favorito.
-            <br />O próximo horário pode ser o seu.
+            <br />
+            Consulte a disponibilidade com a Amanda.
           </p>
           <BookingLink />
           <a

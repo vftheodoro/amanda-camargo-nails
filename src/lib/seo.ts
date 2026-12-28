@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { business } from "@/content/business";
-import { services } from "@/content/services";
+import type { ServicePage } from "@/types/content";
 
 export const isPreview = process.env.VERCEL_ENV === "preview";
 
@@ -25,7 +25,7 @@ export function pageMetadata(
           url: "/opengraph-image",
           width: 1200,
           height: 630,
-          alt: "Amanda Camargo Nails — nail designer em Barnabés, Juquitiba",
+          alt: "Amanda Camargo Nails — nail designer, em breve em Sorocaba",
         },
       ],
     },
@@ -41,49 +41,58 @@ export function pageMetadata(
   };
 }
 
-export function businessSchema() {
+const organizationId = `${business.domain}/#organization`;
+const personId = `${business.domain}/#amanda`;
+
+// Organization e não LocalBusiness/NailSalon: ainda não há endereço físico em
+// Sorocaba, e o Google exige endereço para marcação de negócio local.
+export function siteSchema() {
   return {
     "@context": "https://schema.org",
-    "@type": "NailSalon",
-    "@id": `${business.domain}/#studio`,
-    name: business.name,
-    url: business.domain,
-    image: `${business.domain}/images/amanda-editorial.webp`,
-    telephone: `+${business.phone}`,
-    description:
-      "Alongamento em gel com molde F1, banho de gel, manicure e pedicure em Barnabés, Juquitiba. Atendimento com hora marcada, das 08h às 17h.",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: business.address.street,
-      addressLocality: business.address.city,
-      addressRegion: business.address.state,
-      postalCode: business.address.postalCode,
-      addressCountry: "BR",
-    },
-    areaServed: [
-      { "@type": "City", name: "Juquitiba" },
-      { "@type": "Place", name: "Barnabés" },
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": organizationId,
+        name: business.name,
+        url: business.domain,
+        logo: `${business.domain}/apple-icon.png`,
+        image: `${business.domain}/images/amanda-editorial.webp`,
+        description:
+          "Nail design de Amanda Camargo: alongamento em gel com molde F1, banho de gel, manicure e pedicure. Em breve em Sorocaba.",
+        telephone: `+${business.phone}`,
+        sameAs: [business.instagramUrl],
+        founder: { "@id": personId },
+      },
+      {
+        "@type": "Person",
+        "@id": personId,
+        name: "Amanda Camargo",
+        jobTitle: "Nail designer",
+        image: `${business.domain}/images/amanda-editorial.webp`,
+        worksFor: { "@id": organizationId },
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${business.domain}/#website`,
+        url: business.domain,
+        name: business.name,
+        inLanguage: "pt-BR",
+        publisher: { "@id": organizationId },
+      },
     ],
-    sameAs: [business.instagramUrl],
-    priceRange: "R$ 10 – R$ 120",
-    hasOfferCatalog: {
-      "@type": "OfferCatalog",
-      name: "Serviços e valores",
-      itemListElement: services.map((service) => ({
-        "@type": "Offer",
-        price: service.price,
-        priceCurrency: "BRL",
-        description: service.unit
-          ? `${service.name}: valor ${service.unit}`
-          : service.description,
-        itemOffered: {
-          "@type": "Service",
-          name: service.name,
-          description: service.description,
-          provider: { "@id": `${business.domain}/#studio` },
-        },
-      })),
-    },
+  };
+}
+
+export function serviceSchema(page: ServicePage) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: page.name,
+    serviceType: page.name,
+    description: page.description,
+    url: `${business.domain}/servicos/${page.slug}`,
+    image: `${business.domain}${page.image}`,
+    provider: { "@id": organizationId },
   };
 }
 

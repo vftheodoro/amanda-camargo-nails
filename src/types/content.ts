@@ -41,13 +41,6 @@ export interface Business {
   domain: string;
   phone: string;
   displayPhone: string;
-  bookingUrl: string;
   instagramUrl: string;
-  address: {
-    street: string;
-    neighborhood: string;
-    city: string;
-    state: string;
-    postalCode: string;
-  };
+  location: { city: string; state: string };
 }

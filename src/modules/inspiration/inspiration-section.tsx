@@ -21,7 +21,7 @@ export function InspirationSection() {
               aria-hidden="true"
             />
           </div>
-          <p className="eyebrow">Um dos estilos mais pedidos por aqui</p>
+          <p className="eyebrow">Um dos estilos mais pedidos à Amanda</p>
           <h2 id="inspiration-title">
             Do seu natural
             <br />
@@ -45,7 +45,7 @@ export function InspirationSection() {
               <Icon name="sparkle" /> Cada detalhe importa
             </span>
           </div>
-          <BookingLink>Reservar meu momento</BookingLink>
+          <BookingLink>Consultar disponibilidade</BookingLink>
           <Link className="text-link" href="/galeria">
             Quero ver trabalhos reais <Icon name="arrow" />
           </Link>

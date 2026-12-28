@@ -30,22 +30,20 @@ export function SiteFooter() {
             <h2>Explore</h2>
             <Link href="/servicos">Serviços e valores</Link>
             <Link href="/galeria">Galeria de trabalhos</Link>
-            <Link href="/contato">Localização e contato</Link>
+            <Link href="/contato">Contato · Sorocaba</Link>
             <Link href="/privacidade">Privacidade</Link>
           </div>
           <div>
             <h2>Vamos cuidar de você?</h2>
             <p>
-              {business.address.street}
+              Em breve em Sorocaba, SP.
               <br />
-              Barnabés · Juquitiba, SP
-              <br />
-              CEP {business.address.postalCode}
+              Endereço e data a confirmar.
             </p>
             <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer">
               {business.displayPhone}
             </a>
-            <p>Das 08h às 17h, com horário marcado.</p>
+            <p>Consulte a disponibilidade pelo WhatsApp.</p>
           </div>
         </div>
         <div className="footer-credit">
