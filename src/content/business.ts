@@ -5,20 +5,14 @@ export const business: Business = {
   domain: "https://amandacamargonails.com.br",
   phone: "5513996747426",
   displayPhone: "(13) 99674-7426",
-  bookingUrl: "https://online.maapp.com.br/Amandacahnails",
   instagramUrl: "https://www.instagram.com/amandacah_nails/",
-  address: {
-    street: "Rua Antônio Soares Godinho, 75",
-    neighborhood: "Barnabés",
-    city: "Juquitiba",
-    state: "SP",
-    postalCode: "06950-000",
-  },
+  // Mudança em andamento: endereço e data de início ainda não confirmados.
+  location: { city: "Sorocaba", state: "SP" },
 };
 
 export const policies = [
-  "Agende antecipadamente, conforme os horários disponíveis.",
-  "Se você tem alongamento ou outro procedimento feito por outra profissional, informe no agendamento.",
+  "Marque com antecedência, conforme a disponibilidade.",
+  "Se você tem alongamento ou outro procedimento feito por outra profissional, informe já no primeiro contato.",
   "Escolha o serviço com atenção para reservarmos o tempo adequado para você.",
   "Se precisar cancelar, avise com pelo menos 24 horas de antecedência.",
   "A tolerância de atraso é de 10 minutos. Após esse período, o atendimento poderá ser reduzido ou remarcado, conforme a disponibilidade.",
@@ -26,9 +20,9 @@ export const policies = [
 
 export const faqs = [
   {
-    question: "Onde fica o atendimento?",
+    question: "Amanda já atende em Sorocaba?",
     answer:
-      "O atendimento acontece na Rua Antônio Soares Godinho, 75, no bairro Barnabés, em Juquitiba–SP. É necessário agendar seu horário antecipadamente.",
+      "Ainda não. Amanda está se mudando para Sorocaba–SP junto com o seu negócio, e o endereço e a data de início ainda não foram confirmados. Fale pelo WhatsApp para consultar a disponibilidade e acompanhar a novidade.",
   },
   {
     question: "Qual é a diferença entre alongamento e banho de gel?",
@@ -46,13 +40,13 @@ export const faqs = [
       "A manutenção é indicada entre 15 e 30 dias, de acordo com o crescimento das unhas. Amanda orienta o intervalo adequado para cada cliente durante o atendimento.",
   },
   {
-    question: "Como faço para agendar?",
+    question: "Como consulto a disponibilidade?",
     answer:
-      "Clique em Agendar horário para consultar a disponibilidade na MinhaAgenda. Se tiver dúvidas sobre a técnica ou um procedimento anterior, fale pelo WhatsApp. O atendimento é das 08h às 17h, somente com horário marcado.",
+      "Fale com Amanda pelo WhatsApp. Os dias, os horários e o local do atendimento em Sorocaba ainda serão definidos. Os valores do site são a tabela atual: confirme-os na consulta.",
   },
   {
-    question: "Posso ir com alongamento de outra profissional?",
+    question: "Posso fazer o serviço se tenho alongamento de outra profissional?",
     answer:
-      "Sim, mas é importante informar isso no momento do agendamento. Assim, Amanda poderá orientar sobre avaliação, eventual remoção e o tempo necessário para seu atendimento.",
+      "Sim, mas é importante informar isso no primeiro contato. Assim, Amanda poderá orientar sobre avaliação, eventual remoção e o tempo necessário para seu atendimento.",
   },
 ] as const;

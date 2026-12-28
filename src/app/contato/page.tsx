@@ -5,8 +5,8 @@ import { Icon } from "@/components/icon";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata(
-  "Contato e localização em Barnabés, Juquitiba",
-  "Amanda Camargo Nails: Rua Antônio Soares Godinho, 75, Barnabés, Juquitiba. WhatsApp (13) 99674-7426. Atendimento das 08h às 17h com agendamento.",
+  "Contato: em breve em Sorocaba",
+  "Fale com a nail designer Amanda Camargo pelo WhatsApp (13) 99674-7426 e consulte a disponibilidade. Endereço e data em Sorocaba a confirmar.",
   "/contato",
 );
 export default function ContactPage() {
@@ -21,7 +21,7 @@ export default function ContactPage() {
             com um <em>olá.</em>
           </>
         }
-        description="Consulte a agenda ou converse com Amanda para escolher o serviço ideal. Atendimento em Barnabés, Juquitiba–SP."
+        description="Converse com Amanda para escolher o serviço ideal e consultar a disponibilidade. Em breve em Sorocaba–SP."
         path="/contato"
         label="Contato"
       />
@@ -29,7 +29,7 @@ export default function ContactPage() {
       <section className="section">
         <div className="container policy-layout">
           <div>
-            <p className="eyebrow">Antes de agendar</p>
+            <p className="eyebrow">Antes de marcar</p>
             <h2>
               Combinados que
               <br />

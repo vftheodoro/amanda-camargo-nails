@@ -13,8 +13,8 @@ import { business } from "@/content/business";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata(
-  "Nail designer em Barnabés, Juquitiba",
-  "Alongamento em gel com molde F1, banho de gel, manicure e pedicure em Barnabés, Juquitiba. Veja os trabalhos, preços e agende com Amanda Camargo.",
+  "Nail designer em breve em Sorocaba",
+  "Alongamento em gel com molde F1, banho de gel, manicure e pedicure com Amanda Camargo. Em breve em Sorocaba: veja os trabalhos e consulte valores.",
 );
 
 export default function Home() {
@@ -36,7 +36,7 @@ export default function Home() {
             },
             {
               icon: "calendar" as const,
-              title: "Um horário só para você",
+              title: "Um momento só para você",
               text: "Tranquilidade do início ao fim",
             },
           ].map((item) => (
@@ -80,7 +80,7 @@ export default function Home() {
         <div className="container">
           <div className="section-heading-row">
             <SectionTitle
-              eyebrow="Feitas por aqui"
+              eyebrow="Feitas por Amanda"
               title={
                 <>
                   Cada unha, uma <em>inspiração.</em>

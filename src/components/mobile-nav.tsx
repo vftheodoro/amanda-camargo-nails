@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRef } from "react";
-import { business } from "@/content/business";
+import { whatsappUrl } from "@/lib/links";
 
 export function MobileNav({
   links,
@@ -40,8 +40,8 @@ export function MobileNav({
             {link.label}
           </Link>
         ))}
-        <a href={business.bookingUrl} target="_blank" rel="noopener noreferrer">
-          Agendar horário ↗
+        <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer">
+          Consultar disponibilidade ↗
         </a>
       </nav>
     </details>

@@ -37,6 +37,10 @@ export function PriceList({ category }: { category?: ServiceCategory }) {
           </div>
         </article>
       ))}
+      <p className="small-note">
+        Valores da tabela atual. Confirme com Amanda ao consultar a
+        disponibilidade em Sorocaba.
+      </p>
     </div>
   );
 }

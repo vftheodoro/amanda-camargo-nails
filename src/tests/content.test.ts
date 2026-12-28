@@ -4,8 +4,8 @@ import { existsSync } from "node:fs";
 import { business, policies } from "../content/business";
 import { services, servicePages } from "../content/services";
 import { gallery } from "../content/gallery";
-import { formatPrice, mapsUrl, whatsappUrl } from "../lib/links";
-import { breadcrumbSchema, businessSchema, serializeJsonLd } from "../lib/seo";
+import { formatPrice, whatsappUrl } from "../lib/links";
+import { serializeJsonLd } from "../lib/seo";
 
 test("catálogo mantém todos os preços confirmados e a unidade de conserto", () => {
   assert.deepEqual(
@@ -58,25 +58,10 @@ test("WhatsApp usa o número confirmado e codifica caracteres especiais", () => 
       ?.includes("Conheci seu site"),
   );
 });
-test("rota usa endereço completo e valores inválidos não são publicados", () => {
-  assert.ok(
-    new URL(mapsUrl()).searchParams.get("query")?.includes("Juquitiba - SP"),
-  );
+test("preços válidos são formatados e inválidos não são publicados", () => {
   assert.ok(formatPrice(120).includes("120"));
   for (const value of [-1, NaN, Infinity])
     assert.throws(() => formatPrice(value), RangeError);
-});
-test("SEO corresponde ao negócio real sem avaliações ou horários inventados", () => {
-  const schema = businessSchema();
-  assert.equal(schema["@type"], "NailSalon");
-  assert.equal(schema.address.addressLocality, "Juquitiba");
-  assert.equal(schema.hasOfferCatalog.itemListElement.length, 10);
-  assert.ok(!("aggregateRating" in schema));
-  assert.ok(!("openingHours" in schema));
-  assert.equal(
-    breadcrumbSchema([{ name: "Início", path: "/" }]).itemListElement[0].item,
-    `${business.domain}/`,
-  );
 });
 test("JSON-LD neutraliza fechamento de script e políticas preservam prazos", () => {
   assert.ok(

@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 export const alt =
-  "Amanda Camargo Nails — Nail designer em Barnabés, Juquitiba";
+  "Amanda Camargo Nails — nail designer, em breve em Sorocaba";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 export default function OpenGraphImage() {
@@ -29,7 +29,7 @@ export default function OpenGraphImage() {
           Alongamento · Banho de gel · Manicure & Pedicure
         </div>
         <div style={{ fontSize: 22, marginTop: 30 }}>
-          Barnabés, Juquitiba – SP · amandacamargonails.com.br
+          Em breve em Sorocaba – SP · amandacamargonails.com.br
         </div>
       </div>
     ),

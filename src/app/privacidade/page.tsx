@@ -5,7 +5,7 @@ import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata(
   "Privacidade",
-  "Saiba como o site Amanda Camargo Nails utiliza dados de navegação e links para agendamento e contato.",
+  "Saiba como o site Amanda Camargo Nails utiliza dados de navegação e links de contato.",
   "/privacidade",
 );
 export default function PrivacyPage() {
@@ -23,12 +23,12 @@ export default function PrivacyPage() {
         label="Privacidade"
       />
       <article className="container legal-copy">
-        <p>Última atualização: 23 de outubro de 2026.</p>
+        <p>Última atualização: 28 de dezembro de 2026.</p>
         <h2>Sobre este site</h2>
         <p>
-          Este é o site de apresentação de {business.name}, localizado na{" "}
-          {business.address.street}, Barnabés, Juquitiba–SP. O site apresenta
-          serviços, valores, trabalhos e formas de contato.
+          Este é o site de apresentação de {business.name}, que em breve estará
+          em Sorocaba–SP. O site apresenta serviços, valores, trabalhos e formas
+          de contato.
         </p>
         <h2>Dados de navegação</h2>
         <p>
@@ -38,13 +38,11 @@ export default function PrivacyPage() {
           instalamos ferramentas de publicidade, rastreamento comportamental ou
           formulários de cadastro nesta versão.
         </p>
-        <h2>Agendamento e WhatsApp</h2>
+        <h2>WhatsApp</h2>
         <p>
-          Ao clicar nos botões de agendamento, você será direcionada à
-          MinhaAgenda. Ao iniciar uma conversa, será direcionada ao WhatsApp.
-          Dados fornecidos nesses serviços seguem também as políticas dos
-          respectivos provedores e são utilizados para atender à sua solicitação
-          e organizar o atendimento.
+          Ao iniciar uma conversa, você será direcionada ao WhatsApp. Os dados
+          fornecidos nesse serviço seguem também as políticas do provedor e são
+          utilizados para atender à sua solicitação e organizar o atendimento.
         </p>
         <h2>Fotografias</h2>
         <p>
@@ -68,9 +66,8 @@ export default function PrivacyPage() {
         </p>
         <h2>Links externos</h2>
         <p>
-          Este site contém links para Instagram, Google Maps, MinhaAgenda e
-          WhatsApp. Ao acessá-los, consulte as informações de privacidade de
-          cada plataforma.
+          Este site contém links para Instagram, WhatsApp e Bythe. Ao
+          acessá-los, consulte as informações de privacidade de cada plataforma.
         </p>
       </article>
     </>

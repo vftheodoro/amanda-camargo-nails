@@ -13,7 +13,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/privacidade",
   ].map((path) => ({
     url: `${business.domain}${path}`,
-    lastModified: new Date("2026-10-23"),
-    priority: path === "/" ? 1 : path === "/privacidade" ? 0.3 : 0.8,
+    lastModified: new Date("2026-12-28"),
   }));
 }

@@ -6,6 +6,7 @@ import { Icon } from "@/components/icon";
 
 export function ServiceCards() {
   return (
+    <>
     <div className="service-grid">
       {servicePages.map((service, i) => {
         const prices = services
@@ -55,5 +56,9 @@ export function ServiceCards() {
         );
       })}
     </div>
+    <p className="small-note">
+      Valores da tabela atual, a confirmar na consulta.
+    </p>
+    </>
   );
 }

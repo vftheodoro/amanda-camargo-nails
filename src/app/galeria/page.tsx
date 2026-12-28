@@ -4,8 +4,8 @@ import { ContactSection } from "@/modules/contact/contact-section";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata(
-  "Galeria de unhas e nail art em Juquitiba",
-  "Inspire-se em trabalhos reais de Amanda Camargo: francesinhas, nail art, unhas clássicas e pedicure em Barnabés, Juquitiba.",
+  "Galeria de unhas e nail art",
+  "Trabalhos reais de Amanda Camargo, nail designer em breve em Sorocaba: francesinhas, nail art, unhas clássicas e pedicure para se inspirar.",
   "/galeria",
 );
 export default function GalleryPage() {

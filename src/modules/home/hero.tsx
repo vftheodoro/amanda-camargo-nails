@@ -17,8 +17,8 @@ export function Hero() {
         />
         <div className="hero-copy">
           <p className="eyebrow">
-            <Icon name="sparkle" className="small-star" /> Nail designer em
-            Barnabés, Juquitiba
+            <Icon name="sparkle" className="small-star" /> Nail designer · Em breve
+            em Sorocaba
           </p>
           <h1>
             Beleza em
@@ -47,7 +47,7 @@ export function Hero() {
         <div className="hero-portrait">
           <Image
             src="/images/amanda-editorial.webp"
-            alt="Amanda Camargo, nail designer em Barnabés, Juquitiba"
+            alt="Retrato editorial de Amanda Camargo, nail designer"
             fill
             priority
             sizes="(max-width: 760px) 100vw, 55vw"

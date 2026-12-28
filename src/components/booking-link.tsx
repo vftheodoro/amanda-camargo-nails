@@ -1,16 +1,16 @@
-import { business } from "@/content/business";
+import { whatsappUrl } from "@/lib/links";
 import { Icon } from "./icon";
 
 export function BookingLink({
   className = "",
-  children = "Agendar meu horário",
+  children = "Consultar disponibilidade",
 }: {
   className?: string;
   children?: React.ReactNode;
 }) {
   return (
     <a
-      href={business.bookingUrl}
+      href={whatsappUrl()}
       target="_blank"
       rel="noopener noreferrer"
       className={`button button-primary ${className}`}

@@ -22,7 +22,7 @@ export function SiteHeader() {
     { href: "/#sobre", label: "A Amanda" },
     { href: "/servicos", label: "Serviços" },
     { href: "/galeria", label: "Nossos trabalhos" },
-    { href: "/contato", label: "Localização" },
+    { href: "/contato", label: "Sorocaba" },
   ];
   return (
     <header className="site-header">
@@ -35,7 +35,7 @@ export function SiteHeader() {
             </Link>
           ))}
         </nav>
-        <BookingLink className="header-booking">Agendar horário</BookingLink>
+        <BookingLink className="header-booking">Falar com Amanda</BookingLink>
         <MobileNav links={links} />
       </div>
     </header>
